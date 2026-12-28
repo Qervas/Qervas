@@ -4,7 +4,7 @@ Graphics and engine programmer. MSc in computer science, Linköping University, 
 
 [![A forest in morning mist, rendered by Ohao Engine](ohao-forest.jpg)](https://qervas.github.io/ohao_engine_showcase/)
 
-**[Ohao Engine](https://qervas.github.io/ohao_engine_showcase/)** is my own game engine, written from scratch in C++20 and Vulkan. The source is private for now, but the [renders](https://qervas.github.io/ohao_engine_showcase/) and a [book on how it draws light](https://qervas.github.io/ohao_engine_showcase/book/) are public.
+**[Ohao Engine](https://qervas.github.io/ohao_engine_showcase/)** is my own game engine, written from scratch in C++20 and Vulkan. I am making a first-person shooter on it now. The source is private for now, but the [renders](https://qervas.github.io/ohao_engine_showcase/) and a [book on how it draws light](https://qervas.github.io/ohao_engine_showcase/book/) are public.
 
 More of my work:
 
@@ -13,6 +13,6 @@ More of my work:
 - [water_simulation](https://github.com/Qervas/water_simulation): a fluid solver on the GPU in CUDA, rebuilt this year from my bachelor project
 - [articulate](https://github.com/OhaoTech/articulate): furniture with doors and drawers, written as code and tested in a physics simulator
 
-I also work on AI for 3D. During my internship at Freedo I coupled a physics solver to Gaussian Splatting, so scanned scenes can deform and break. My side project NIUA makes 3D data and checks it with physics.
+I also work on AI for 3D. During my internship at Freedo I coupled a physics solver to Gaussian Splatting, so scanned scenes can deform and break. I have also published two datasets for physics simulation: [200 household objects](https://huggingface.co/datasets/Qervas/niua-simready-openusd-v2) and [broken robot files with their fixes](https://huggingface.co/datasets/Qervas/niua-physics-repair-v2).
 
 I'm looking for a graphics, engine or simulation job. My CV is on [qervas.github.io](https://qervas.github.io).
