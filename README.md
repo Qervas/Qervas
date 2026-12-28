@@ -13,4 +13,6 @@ More of my work:
 - [water_simulation](https://github.com/Qervas/water_simulation): a fluid solver on the GPU in CUDA, rebuilt this year from my bachelor project
 - [articulate](https://github.com/OhaoTech/articulate): furniture with doors and drawers, written as code and tested in a physics simulator
 
+I also work on AI for 3D. During my internship at Freedo I coupled a physics solver to Gaussian Splatting, so scanned scenes can deform and break. My side project NIUA makes 3D data and checks it with physics.
+
 I'm looking for a graphics, engine or simulation job. My CV is on [qervas.github.io](https://qervas.github.io).
