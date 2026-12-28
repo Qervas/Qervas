@@ -2,13 +2,13 @@
 
 Graphics and engine programmer. MSc in computer science, Linköping University, 2026.
 
-![A rainy night street, rendered in Ohao](https://qervas.github.io/ohao_engine_showcase/images/after-rain.webp)
+[![A forest in morning mist, rendered by Ohao Engine](ohao-forest.jpg)](https://qervas.github.io/ohao_engine_showcase/)
 
-**[Ohao Engine](https://qervas.github.io/ohao_engine_showcase/)** is my own C++20 and Vulkan game engine. The picture above comes out of it. The source is private for now, but the [renders](https://qervas.github.io/ohao_engine_showcase/) and a [book on how it draws light](https://qervas.github.io/ohao_engine_showcase/book/) are public.
+**[Ohao Engine](https://qervas.github.io/ohao_engine_showcase/)** is my own game engine, written from scratch in C++20 and Vulkan. The source is private for now, but the [renders](https://qervas.github.io/ohao_engine_showcase/) and a [book on how it draws light](https://qervas.github.io/ohao_engine_showcase/book/) are public.
 
-Code you can read:
+More of my work:
 
-- [CamMatrixCapture](https://github.com/Qervas/CamMatrixCapture): C++ software that runs a 12-camera rig and a turntable (master's thesis)
+- [Master's thesis](https://github.com/Qervas/neural-rendering-thesis): I photographed 15 objects with 12 cameras and compared photogrammetry, NeRF and 3D Gaussian Splatting on them. The PDF, slides and dataset are all there.
 - [path_tracer](https://github.com/Qervas/path_tracer): the same path tracer on the CPU and in CUDA
 - [water_simulation](https://github.com/Qervas/water_simulation): a fluid solver on the GPU in CUDA, rebuilt this year from my bachelor project
 - [articulate](https://github.com/OhaoTech/articulate): furniture with doors and drawers, written as code and tested in a physics simulator
