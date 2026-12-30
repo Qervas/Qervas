@@ -4,7 +4,7 @@ Graphics and engine programmer. MSc in computer science, Linköping University, 
 
 [![A woman in a red dress spins in shallow black water, rendered by Ohao Engine](the-dancer.webp)](https://qervas.github.io/ohao_engine_showcase/#the-dancer)
 
-[Watch the whole film with sound](https://qervas.github.io/ohao_engine_showcase/#the-dancer): 36 seconds, with simulated dress, hair and water, path traced in Ohao Engine on my laptop.
+This is from a 36-second film I rendered in Ohao Engine on my laptop. The dress, hair and water are simulated. [Watch it with sound](https://qervas.github.io/ohao_engine_showcase/#the-dancer).
 
 **[Ohao Engine](https://qervas.github.io/ohao_engine_showcase/)** is my own game engine, written from scratch in C++20 and Vulkan. I am making a first-person shooter on it now. The source is private for now, but the [renders](https://qervas.github.io/ohao_engine_showcase/) and a [book on how it draws light](https://qervas.github.io/ohao_engine_showcase/book/) are public.
 
